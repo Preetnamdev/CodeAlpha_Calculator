@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101812">
+    <meta name="description" content="A beautifully simple, modern calculator.">
+    <title>Verdant — Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Verdant home">
+                <span class="brand-mark" aria-hidden="true">v</span>
+                <span>verdant<span class="brand-period">.</span></span>
+            </a>
+            <div class="topbar-caption"><span class="status-dot"></span> A little clarity, calculated.</div>
+        </header>
+
+        <section class="workspace" aria-label="Calculator workspace">
+            <section class="calculator-card" aria-label="Calculator">
+                <div class="card-heading">
+                    <div>
+                        <p class="eyebrow">YOUR SPACE</p>
+                        <h1>Calculator</h1>
+                    </div>
+                    <div class="heading-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="4" y="2.75" width="16" height="18.5" rx="3.2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7.5h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="display" aria-live="polite" aria-atomic="true">
+                    <div class="display-meta">
+                        <span id="display-label">READY WHEN YOU ARE</span>
+                        <span class="keyboard-hint">⌨ <span>keyboard ready</span></span>
+                    </div>
+                    <div class="expression" id="expression" aria-label="Current expression">0</div>
+                    <div class="preview-row">
+                        <span id="preview-label">PREVIEW</span>
+                        <output id="preview" aria-label="Calculation preview">&nbsp;</output>
+                    </div>
+                </div>
+
+                <div class="keypad" aria-label="Calculator buttons">
+                    <button class="key key-utility" type="button" data-action="clear" aria-label="Clear all">AC</button>
+                    <button class="key key-utility" type="button" data-action="delete" aria-label="Delete last character">DEL</button>
+                    <button class="key key-utility" type="button" data-value="%" aria-label="Percent">%</button>
+                    <button class="key key-operator" type="button" data-value="÷" aria-label="Divide">÷</button>
+
+                    <button class="key" type="button" data-value="7">7</button>
+                    <button class="key" type="button" data-value="8">8</button>
+                    <button class="key" type="button" data-value="9">9</button>
+                    <button class="key key-operator" type="button" data-value="×" aria-label="Multiply">×</button>
+
+                    <button class="key" type="button" data-value="4">4</button>
+                    <button class="key" type="button" data-value="5">5</button>
+                    <button class="key" type="button" data-value="6">6</button>
+                    <button class="key key-operator" type="button" data-value="-" aria-label="Subtract">−</button>
+
+                    <button class="key" type="button" data-value="1">1</button>
+                    <button class="key" type="button" data-value="2">2</button>
+                    <button class="key" type="button" data-value="3">3</button>
+                    <button class="key key-operator" type="button" data-value="+" aria-label="Add">+</button>
+
+                    <button class="key key-zero" type="button" data-value="0">0</button>
+                    <button class="key" type="button" data-value="." aria-label="Decimal point">.</button>
+                    <button class="key key-equals" type="button" data-action="equals" aria-label="Calculate">=</button>
+                </div>
+                <p class="card-footnote"><span class="footnote-sparkle">✳</span> Thoughtfully made for the little things.</p>
+            </section>
+
+            <aside class="history-card" aria-label="Calculation history">
+                <div class="history-heading">
+                    <div>
+                        <p class="eyebrow">YOUR RECENT WORK</p>
+                        <h2>History</h2>
+                    </div>
+                    <button class="clear-history" id="clear-history" type="button" aria-label="Clear calculation history" title="Clear history">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M4 7h16M10 11v6m4-6v6M6.5 7l.8 13h9.4l.8-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="history-list" id="history-list" aria-live="polite">
+                    <div class="history-empty">
+                        <span class="history-empty-icon" aria-hidden="true">↗</span>
+                        <p>Your calculations will<br>find a home here.</p>
+                    </div>
+                </div>
+                <div class="history-footer"><span class="history-indicator"></span> PRIVATE ON THIS DEVICE</div>
+            </aside>
+        </section>
+
+        <footer class="page-footer">
+            <span>Made for moments that add up.</span>
+            <span>VERDANT CALCULATOR <span aria-hidden="true">·</span> 01</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
